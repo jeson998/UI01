@@ -1,0 +1,223 @@
+/* ==========================================================================
+   Liquid Porcelain UI — 4-Tier Physical Materials, Ambient Light & Cutouts
+   ========================================================================== */
+
+.lp-studio-canvas {
+  background: var(--lp-studio-bg);
+  color: var(--lp-ink-primary);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+}
+
+.lp-shell {
+  background: var(--lp-shell-bg);
+  border-radius: var(--lp-radius-shell);
+  border: 1.5px solid var(--lp-shell-border);
+  box-shadow: var(--lp-shadow-shell);
+}
+
+/* 4-Layer Directional Studio Illumination inside Center Sculpted Well */
+.lp-hero-ambient {
+  background:
+    radial-gradient(
+      ellipse 46% 34% at 18% 12%,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(248, 248, 251, 0.55) 48%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 34% 24% at 44% 52%,
+      rgba(226, 208, 176, 0.68) 0%,
+      rgba(222, 205, 175, 0.34) 52%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 35% 32% at 88% 36%,
+      rgba(168, 170, 180, 0.42) 0%,
+      transparent 72%
+    ),
+    linear-gradient(180deg, #e5e6ea 0%, #d5d6dc 42%, #d8d9df 100%);
+}
+
+[data-lp-theme='obsidian'] .lp-hero-ambient {
+  background:
+    radial-gradient(
+      ellipse 46% 34% at 18% 12%,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.02) 48%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 34% 24% at 44% 52%,
+      rgba(226, 202, 162, 0.2) 0%,
+      rgba(216, 192, 152, 0.08) 52%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 35% 32% at 88% 36%,
+      rgba(0, 0, 0, 0.35) 0%,
+      transparent 72%
+    ),
+    linear-gradient(180deg, #252730 0%, #1d1f27 42%, #1f2129 100%);
+}
+
+/* Recessed Wells */
+.lp-well-rail {
+  background: var(--lp-well-rail);
+}
+
+.lp-well-rail-util {
+  background: var(--lp-well-rail-util);
+}
+
+.lp-well-panel {
+  background: var(--lp-well-panel);
+}
+
+.lp-well-island {
+  background: var(--lp-well-island);
+}
+
+/* Frosted Glass Surfaces */
+.lp-glass {
+  background: var(--lp-glass-bg);
+  backdrop-filter: blur(22px) saturate(115%);
+  -webkit-backdrop-filter: blur(22px) saturate(115%);
+  border: 1px solid var(--lp-glass-border);
+  box-shadow: var(--lp-glass-inset);
+}
+
+.lp-glass-kpi {
+  background: var(--lp-glass-kpi-bg);
+  backdrop-filter: blur(22px) saturate(115%);
+  -webkit-backdrop-filter: blur(22px) saturate(115%);
+  border-top: 1px solid var(--lp-glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Matte Graphite & Crisp White Surfaces */
+.lp-graphite {
+  background: var(--lp-graphite-bg);
+  color: var(--lp-graphite-text);
+  box-shadow: var(--lp-graphite-inset);
+}
+
+.lp-graphite:hover {
+  background: var(--lp-graphite-bg-hover);
+}
+
+.lp-surface-white {
+  background: var(--lp-white-surface);
+  color: var(--lp-ink-primary);
+  box-shadow: var(--lp-shadow-orb-light);
+}
+
+/* ==========================================================================
+   The 4 Signature Silk-Metallic & Holographic Finishes
+   ========================================================================== */
+
+/* Finish A: Warm Champagne Satin */
+.lp-metal-champagne {
+  background:
+    radial-gradient(ellipse 95% 60% at 18% 12%, rgba(255, 253, 248, 0.92) 0%, transparent 62%),
+    radial-gradient(ellipse 80% 55% at 78% 72%, rgba(246, 240, 228, 0.58) 0%, transparent 60%),
+    linear-gradient(132deg, #f4efe4 0%, #e6dec9 32%, #f1ebdd 50%, #d9ceb9 74%, #e8e0cf 100%);
+  border: 1px solid rgba(255, 253, 248, 0.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.82);
+}
+
+/* Finish B1: Pastel Iridescent Pearl — Warm Peach -> Lilac -> Ice */
+.lp-metal-iridescent-warm {
+  background:
+    radial-gradient(ellipse 80% 55% at 22% 18%, rgba(255, 255, 255, 0.85) 0%, transparent 58%),
+    linear-gradient(
+      138deg,
+      #f7f8fc 0%,
+      #eef1f8 26%,
+      #d2e4f8 46%,
+      #ddd2f6 64%,
+      #f5d5c4 82%,
+      #efe8f4 100%
+    );
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+/* Finish B2: Pastel Iridescent Pearl — Ice-Blue -> Periwinkle -> Blush */
+.lp-metal-iridescent-cool {
+  background:
+    radial-gradient(ellipse 85% 52% at 72% 16%, rgba(255, 255, 255, 0.85) 0%, transparent 56%),
+    linear-gradient(
+      135deg,
+      #f5f7fb 0%,
+      #d6e7fa 35%,
+      #c8ddf7 52%,
+      #d7cff5 73%,
+      #ece4f3 100%
+    );
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+/* Finish C: Cool Brushed Silver / Platinum Satin */
+.lp-metal-silver {
+  background:
+    radial-gradient(ellipse 90% 55% at 22% 18%, rgba(255, 255, 255, 0.94) 0%, transparent 60%),
+    linear-gradient(134deg, #f6f7fa 0%, #dcdee5 34%, #f2f3f7 54%, #cfd2da 78%, #e6e8ee 100%);
+  border: 1px solid rgba(255, 255, 255, 0.84);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Finish D: Brushed Obsidian / Satin Charcoal */
+.lp-metal-obsidian {
+  background:
+    radial-gradient(ellipse 65% 80% at 38% 22%, rgba(120, 122, 132, 0.44) 0%, transparent 62%),
+    linear-gradient(132deg, #43444a 0%, #26272b 36%, #4a4c53 56%, #232428 80%, #34353a 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+/* ==========================================================================
+   CSS Concave Inverted-Corner Search Notch (Zero SVG Dependency)
+   ========================================================================== */
+.lp-top-notch {
+  position: relative;
+  background: var(--lp-shell-solid);
+  border-radius: 0 0 34px 34px;
+}
+
+.lp-top-notch::before,
+.lp-top-notch::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+}
+
+.lp-top-notch::before {
+  left: -32px;
+  background: radial-gradient(
+    circle at 0 100%,
+    transparent 31.6px,
+    var(--lp-shell-solid) 32px
+  );
+}
+
+.lp-top-notch::after {
+  right: -32px;
+  background: radial-gradient(
+    circle at 100% 100%,
+    transparent 31.6px,
+    var(--lp-shell-solid) 32px
+  );
+}
+
+/* Tabular Numerals for zero jitter during gauge/KPI counters */
+.lp-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.lp-card-serif {
+  font-family: 'Instrument Serif', Newsreader, 'Playfair Display', Georgia, serif;
+}
